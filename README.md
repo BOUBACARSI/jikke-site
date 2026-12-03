@@ -22,9 +22,16 @@ Site statique (HTML + CSS), sans JavaScript, sans cookie, sans pisteur, sans pol
 4. Remplacez `https://boubacarsi.github.io/jikke-site/` par la nouvelle adresse dans les balises `canonical` et `og:` des deux pages.
 
 ## Au lancement sur Google Play
-Le bouton « Rejoindre le pilote » apparaît 3 fois dans `index.html` (commentaires `BOUTON D'ACTION 1/3, 2/3, 3/3`).
-Remplacez le lien `https://wa.me/224624013003?...` par le lien de la fiche Google Play
-(`https://play.google.com/store/apps/details?id=VOTRE.ID.APPLICATION`) et le texte par « Disponible sur Google Play »,
-ou par le badge officiel fourni par Google (https://play.google.com/intl/fr/badges/).
-Pensez aussi à mettre à jour la question « Comment essayer Jikke ? » dans la FAQ.
 
+Déjà préparé dans la branche **`lancement`** (badge officiel Google Play à la place de
+« Rejoindre le pilote », numéro WhatsApp personnel retiré, FAQ « Où télécharger Jikke ? »).
+Le jour où l'application est publique sur Google Play :
+
+```
+git checkout main
+git merge lancement
+git push
+```
+
+GitHub Pages met le site à jour en 1 à 2 minutes. Lien de la fiche :
+https://play.google.com/store/apps/details?id=com.jikke.app
